@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Meta tag using the 'name' attribute for metadata -->
+    <meta name="description" content="A simple demonstration of name attributes in HTML.">
+    <meta name="author" content="Your Name">
+    <title>HTML Name Attribute Examples</title>
+</head>
+<body>
+
+    <h2>1. Form Elements using 'name'</h2>
+    <p>The <code>name</code> attribute is critical here so form data can be submitted to a server.</p>
+    
+    <form action="/submit" method="POST">
+        <!-- Input fields with name attributes -->
+        <label for="fname">First Name:</label><br>
+        <input type="text" id="fname" name="firstname" value="John"><br><br>
+
+        <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" name="lastname" value="Doe"><br><br>
+
+        <!-- Radio buttons group using the same name -->
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <hr>
+
+    <h2>2. Section Navigation using 'name' (Legacy Anchors)</h2>
+    <!-- Jump link pointing to an anchor name -->
+    <a href="#contact-section">Jump to Contact Section</a>
+
+    <div style="margin-top: 500px;">
+        <!-- Anchor tag using the 'name' attribute as a target destination -->
+        <a name="contact-section"></a>
+        <h3>Contact Section</h3>
+        <p>You navigated directly to this section!</p>
+    </div>
+
+</body>
+</html>
